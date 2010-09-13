@@ -1,1 +1,8 @@
-Welcome to the XS wiki!
+Xs is a functional-programming style shell which is based off of another shell, es.
+A few advantages over bash:
+    * More consistent, cleaner syntax
+    * Some functional programming features, like closures
+    * Clean seperation of lexical, dynamic and global variables
+    * Non-linear redirects (perform io with multiple commands at once)
+    * Some convenient string matching functions
+    * Smaller binary
