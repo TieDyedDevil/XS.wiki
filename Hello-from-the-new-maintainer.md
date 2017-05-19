@@ -13,5 +13,7 @@ Going forward, I intend to maintain `xs` primarily for Linux and POSIX platforms
 If you'd like to contribute, please consult the `TODO` file for inspiration.
 
 Best wishes,
+```
   David Lamkins
   May 18, 2017
+```
