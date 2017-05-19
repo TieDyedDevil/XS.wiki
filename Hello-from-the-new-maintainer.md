@@ -4,7 +4,7 @@ I first encountered `xs` in the Fedora distro. I discovered that it wasn't ready
 
 My thanks to Frederic Koehler, the former maintainer and principal author of the changes that built `xs` from its `es` ancestor, for entrusting me to "finish" `xs`. Frederic did a lot of really good work, but got pulled away by other responsibilities before he was able to finish the project.
 
-As it now stands, `xs` is entirely usable. I now use `xs` as my default shell, and have quite a bit of code written in `xs` for my daily use. I have high confidence in the accuracy of the man page, which should be your first resource for understanding the language.
+As it now stands, `xs` is entirely usable. I use `xs` as my default shell, and have quite a bit of code written in `xs` for my daily use. I have high confidence in the accuracy of the man page, which should be your first resource for understanding the language.
 
 I've replaced the autotools build system with `Meson` and `Ninja`. While this can be seen as an inconvenience -- the tools are not nearly as ubiquitous as GNU autotools -- the need to possibly install a new package far outweighs the headaches of dealing with autotools.
 
