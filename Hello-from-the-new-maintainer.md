@@ -1,4 +1,4 @@
-Hello from the new maintainer of xs. My name is David Lamkins.
+Hello from the new maintainer of `xs`. My name is David Lamkins.
 
 I first encountered `xs` in the Fedora distro. I discovered that it wasn't ready for prime-time: the man page didn't match the implementation and crashes were frequent. After several false starts, I was curious enough about what was under the covers to fork `xs` and find out whether I could make it work as designed. Three months and several hundred commits later, the answer is a resounding "yes."
 
